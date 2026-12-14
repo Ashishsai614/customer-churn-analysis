@@ -6,6 +6,8 @@ End-to-end customer churn analysis using Python, PostgreSQL, SQL, and Streamlit.
 
 - **Tableau Public:** [Customer Churn Analysis Dashboard](https://public.tableau.com/app/profile/ashish.sai.parikipandla/viz/CustomerChurnAnalysis_17923241466130/CustomerChurnAnalysisDashboard)
 
+![Customer Churn Analysis Dashboard](screenshots/customer-churn-dashboard.png)
+
 ## Project Overview
 
 This project analyzes telecom customer churn using the Telco Customer Churn dataset. It includes data cleaning, exploratory analysis, SQL-based business analysis, and a Streamlit app for interactive exploration.
